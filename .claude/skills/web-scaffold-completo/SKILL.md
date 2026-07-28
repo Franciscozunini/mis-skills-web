@@ -33,6 +33,33 @@ explícitamente. Pero por defecto, sin que lo aclare: proyecto completo.
 
 ## Estructura mínima esperada
 
+```
+proyecto/
+├── package.json
+├── package-lock.json
+├── vite.config.js (o .ts)
+├── tailwind.config.js
+├── postcss.config.js
+├── eslint.config.js
+├── index.html          (entry point de Vite, no la página final)
+├── .gitignore
+├── README.md
+├── public/
+│   └── (assets estáticos: favicon, imágenes, etc.)
+└── src/
+    ├── main.jsx (o .tsx)
+    ├── App.jsx
+    ├── index.css (con directivas de Tailwind)
+    ├── components/
+    │   ├── Hero.jsx
+    │   ├── Features.jsx
+    │   ├── CTA.jsx
+    │   ├── Footer.jsx
+    │   └── ... (una sección = un componente, nunca todo en App.jsx)
+    └── assets/
+        └── (imágenes, íconos usados por componentes)
+```
+
 ## Por qué componentizado y no todo en un archivo
 
 Cada sección va en su propio componente dentro de src/components/.
